@@ -1,0 +1,19 @@
+# Default project ownership
+* @YOUR_GITHUB_USERNAME
+
+# Core Framework
+/src/main/java/com/personal/framework/core/ @lparmee
+
+# ASM Descriptors Engine
+/src/main/java/com/personal/framework/descriptors/ @lparmee
+
+# API Integrations
+/src/main/java/com/personal/framework/integrations/ @lparmee
+
+# Automated Testing
+/src/test/ @lparmee
+
+# Project configuration and governence
+/.github/ @lparmee
+/pom.xml @lparmee
+/.gitignore @lparmee
